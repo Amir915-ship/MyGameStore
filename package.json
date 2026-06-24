@@ -1,0 +1,12 @@
+{
+  "name": "mygamestore-monorepo",
+  "private": true,
+  "workspaces": [
+    "next-app",
+    "api",
+    "electron-client"
+  ],
+  "scripts": {
+    "postinstall": "echo \"Install complete\""
+  }
+}

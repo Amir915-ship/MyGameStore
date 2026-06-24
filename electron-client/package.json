@@ -1,0 +1,14 @@
+{
+  "name": "electron-client",
+  "version": "0.0.1",
+  "private": true,
+  "main": "main.js",
+  "scripts": {
+    "dev": "electron .",
+    "start": "electron ."
+  },
+  "dependencies": {
+    "electron": "^26.0.0",
+    "axios": "^1.4.0"
+  }
+}
